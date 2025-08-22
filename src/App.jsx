@@ -30,7 +30,7 @@ function App() {
       </p> */}
     
     <div style={{minHeight:'100vh',display:'grid',placeItems:'center',fontSize:32}}>
-      hello arun
+      hello Arunkumar
     </div>
     </>
   )
